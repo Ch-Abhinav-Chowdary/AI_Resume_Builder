@@ -1,0 +1,27 @@
+###I was registering
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+    "username": "abhi",
+    "email": "12@gmail.com",
+    "password": "123456"
+}
+
+### Now i will logout 
+GET http://localhost:3000/api/auth/logout
+Content-Type: application/json
+
+### i will login my self
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+    "email": "12@gmail.com",
+    "password": "123456"
+}
+
+
+### I want to see myself
+GET http://localhost:3000/api/auth/get-me
+Content-Type: application/json

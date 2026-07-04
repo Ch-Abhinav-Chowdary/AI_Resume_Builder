@@ -1,0 +1,16 @@
+4 layers architecture
+
+1st layer: UI
+-> component
+-> pages
+
+2nd layer: Hooks -> for managing state and API layers
+-> Hooks
+
+3rd layer: State -> for storing data
+auth.context.jsx
+ai.context.jsx
+
+4th layer: API -> For communication with backend 
+->services
+->auth.api.js
